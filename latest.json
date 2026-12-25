@@ -1,5 +1,6 @@
 {
-  "version": "1.0.86",
-  "downloadUrl": "https://raw.githubusercontent.com/CeroCee/zentux-releases1/main/v1.0.86/Zentux.v7.exe",
-  "notes": "Agrega sonido de entrada al abrir Zentux."
+  "version": "1.1.0",
+  "downloadUrl": "https://raw.githubusercontent.com/CeroCee/zentux-releases1/main/v1.1.0/Zentux.v7.exe",
+  "sha256": "8EFB36ADF71A6BFC51F5435427FC816AD117A2362BBD9C5944D385C2D0958659",
+  "notes": "Gratis: entras con Discord. Ajustes nuevos, música y un perfil para cada juego."
 }
