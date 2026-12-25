@@ -1,6 +1,8 @@
 {
-  "version": "1.1.1",
-  "downloadUrl": "https://raw.githubusercontent.com/CeroCee/zentux-releases1/main/v1.1.1/Zentux.v7.exe",
-  "sha256": "9F773B277C56E45AAF79D13E681F8B9308F82AD7485030F8D54D1E6F70E03AA4",
-  "notes": "Ventanas y bienvenida nuevas, más simples y claras."
+  "version": "1.1.2",
+  "downloadUrl": "https://raw.githubusercontent.com/CeroCee/zentux-releases1/main/v1.1.2/Zentux.v7.exe",
+  "sha256": "82F3E59C893E859CDBB8C8EC903B37AB2B03117C791F2938DA440CFF86B2FD73",
+  "notes": "Español, English, Português. Se cambia en Ajustes, Zentux, Idioma.",
+  "notesEn": "Spanish, English and Portuguese. Change it in Settings, Zentux, Language.",
+  "notesPt": "Espanhol, inglês e português. Mude em Ajustes, Zentux, Idioma."
 }
