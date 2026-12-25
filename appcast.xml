@@ -8,16 +8,16 @@
     <language>es</language>
 
     <item>
-      <title>Zentux 1.1.2</title>
+      <title>Zentux 1.1.3</title>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
 
       <enclosure
-        url="https://raw.githubusercontent.com/CeroCee/zentux-releases1/main/v1.1.2/Zentux.v7.exe"
+        url="https://raw.githubusercontent.com/CeroCee/zentux-releases1/main/v1.1.3/Zentux.v7.exe"
         sparkle:os="windows"
-        sparkle:version="1.1.2"
-        sparkle:shortVersionString="1.1.2"
+        sparkle:version="1.1.3"
+        sparkle:shortVersionString="1.1.3"
         type="application/octet-stream"
-        length="91055720" />
+        length="91063912" />
     </item>
   </channel>
 </rss>
