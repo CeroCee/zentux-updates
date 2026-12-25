@@ -1,6 +1,6 @@
 {
-  "version": "1.0.77",
-  "downloadUrl": "https://github.com/CeroCee/zentux-updates/releases/download/v1.0.77/ZentuxOptimizer.exe",
-  "sha256": "41E113BD769EF0EE3385689183AE2206D7E62BB5CF6E893ED146ECFEE1329269",
-  "notes": "Corrige las listas desplegables que conservaban visualmente la selección anterior. Las opciones de Roblox y Visual Enhancer ahora actualizan su valor inmediatamente y mantienen la selección conectada correctamente al estado guardado."
+  "version": "1.0.81",
+  "downloadUrl": "https://raw.githubusercontent.com/CeroCee/zentux-releases1/main/optimizer-v1.0.81/Zentux.Optimizer.exe",
+  "sha256": "E03454B67876EE8109EA1675E0E42B073E8C1887DFDA96B7EFD54F3F385BD8E1",
+  "notes": "Gratis: entras con Discord. Corrige varios fallos."
 }
