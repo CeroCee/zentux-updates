@@ -1,8 +1,8 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "downloadUrl": "https://raw.githubusercontent.com/CeroCee/zentux-releases1/main/v1.1.4/Zentux.v7.exe",
-  "sha256": "2FBBEE80A0D3D8823D4DF154320ACD9A98AF2780844A25F9E5CC982884537E61",
-  "notes": "Velocidad inteligente: la más alta que nota tu juego. Y un motor más ligero.",
-  "notesEn": "Smart speed: the highest your game notices. And a lighter engine.",
-  "notesPt": "Velocidade inteligente: a mais alta que o jogo percebe. E um motor mais leve."
+  "sha256": "7E81B2C6791722FFB27923406A38EFA91FECFE165722C862814B3C057BB9C3B4",
+  "notes": "Versión reforzada: la app ahora está más protegida y estable.",
+  "notesEn": "Hardened release: the app is now more protected and stable.",
+  "notesPt": "Versão reforçada: o app agora está mais protegido e estável."
 }
