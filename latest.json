@@ -1,8 +1,8 @@
 {
-  "version": "1.1.5",
-  "downloadUrl": "https://raw.githubusercontent.com/CeroCee/zentux-releases1/main/v1.1.4/Zentux.v7.exe",
-  "sha256": "7E81B2C6791722FFB27923406A38EFA91FECFE165722C862814B3C057BB9C3B4",
-  "notes": "Versión reforzada: la app ahora está más protegida y estable.",
-  "notesEn": "Hardened release: the app is now more protected and stable.",
-  "notesPt": "Versão reforçada: o app agora está mais protegido e estável."
+  "version": "1.2.0",
+  "downloadUrl": "https://github.com/CeroCee/zentux-releases1/releases/download/v1.2.0/Zentux.v7.exe",
+  "sha256": "31CE680DBCB19CE05903DABA58235C567A81CC925B86E0766A1C43222D151C42",
+  "notes": "Zentux Plus: asistente de voz premium. Tus códigos guardados de forma local y cifrada. Zentux recuerda lo que le cuentas. Mejoras de estabilidad e interfaz.",
+  "notesEn": "Zentux Plus: premium voice assistant. Your codes stored locally and encrypted. Zentux remembers what you tell it. Stability and interface improvements.",
+  "notesPt": "Zentux Plus: assistente de voz premium. Suas senhas salvas localmente e criptografadas. O Zentux lembra o que você conta. Melhorias de estabilidade e interface."
 }
