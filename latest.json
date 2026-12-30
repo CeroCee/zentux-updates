@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "downloadUrl": "https://zentux.gg/d/v7/1.2.0/Zentux.v7.exe",
-  "sha256": "31CE680DBCB19CE05903DABA58235C567A81CC925B86E0766A1C43222D151C42",
-  "notes": "Zentux Plus: asistente de voz premium. Tus códigos guardados de forma local y cifrada. Zentux recuerda lo que le cuentas. Mejoras de estabilidad e interfaz.",
-  "notesEn": "Zentux Plus: premium voice assistant. Your codes stored locally and encrypted. Zentux remembers what you tell it. Stability and interface improvements.",
-  "notesPt": "Zentux Plus: assistente de voz premium. Suas senhas salvas localmente e criptografadas. O Zentux lembra o que você conta. Melhorias de estabilidade e interface."
+  "version": "1.3.0",
+  "downloadUrl": "https://zentux.gg/d/v7/1.3.0/Zentux.v7.exe",
+  "sha256": "219431CEEFE2413BEAE27B9EED886C8CF21E7E64F3D46D11E195BCB5BFA0B822",
+  "notes": "Nueva versión de Zentux v7.",
+  "notesEn": "New version of Zentux v7.",
+  "notesPt": "Nova versão do Zentux v7."
 }
