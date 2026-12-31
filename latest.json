@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
-  "downloadUrl": "https://zentux.gg/d/v7/1.3.0/Zentux.v7.exe",
-  "sha256": "219431CEEFE2413BEAE27B9EED886C8CF21E7E64F3D46D11E195BCB5BFA0B822",
-  "notes": "Nueva versión de Zentux v7.",
-  "notesEn": "New version of Zentux v7.",
-  "notesPt": "Nova versão do Zentux v7."
+  "version": "1.3.1",
+  "downloadUrl": "https://zentux.gg/d/v7/1.3.1/Zentux.v7.exe",
+  "sha256": "3E8EA32FFFE5DF76398184630637EDAAF25DC3783167A90AE60C02BD5499480D",
+  "notes": "Amplía o gestiona tu almacenamiento desde Mi música → Tu nube. Recibe avisos cuando te quede poco espacio.",
+  "notesEn": "Manage or expand your storage from My music → Your cloud. Get alerts when space runs low.",
+  "notesPt": "Gerencie ou amplie seu armazenamento em Minha música → Sua nuvem. Receba avisos quando o espaço estiver acabando."
 }
